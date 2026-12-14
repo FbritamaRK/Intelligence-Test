@@ -63,8 +63,8 @@
             <span class="nav-btn-badge">BARU</span>
             <span class="nav-btn-icon">📚</span>
             <span class="nav-btn-content">
-              <span class="nav-btn-title">Kemampuan Verbal</span>
-              <span class="nav-btn-desc">Analogi, Sinonim &amp; Antonim</span>
+              <span class="nav-btn-title">Verbal &amp; Logika</span>
+              <span class="nav-btn-desc">Analogi, Deret &amp; Deduksi</span>
             </span>
           </button>
         </nav>
@@ -306,9 +306,9 @@
         <!-- ================= PANEL C: TES KEMAMPUAN VERBAL ================= -->
         <div class="home-test-panel" id="home-panel-verbal">
           <div class="home-hero-icon verbal-icon-glow" aria-hidden="true">📚</div>
-          <h2 class="home-title">Tes Kemampuan Verbal (TPA / Psikotes)</h2>
+          <h2 class="home-title">Tes Verbal, Logika &amp; Deret Angka (TPA)</h2>
           <p class="home-subtitle">
-            Uji perbendaharaan kata, analogi, korelasi makna, sinonim, &amp; antonim standar seleksi <strong>BUMN,
+            Uji perbendaharaan kata, analogi, korelasi makna, penalaran deduktif, &amp; deret bilangan standar seleksi <strong>BUMN,
               Perbankan, CPNS, &amp; Kedinasan</strong>.
           </p>
 
@@ -317,12 +317,16 @@
             <!-- Pilihan Subtes Verbal -->
             <div class="quick-cfg-row">
               <label class="quick-cfg-label">
-                <span>Kategori Soal Verbal</span>
+                <span>Kategori Soal TPA</span>
                 <span class="badge-set-tag badge-tag-emerald">Standar TPA / BUMN</span>
               </label>
               <div class="option-pills" id="home-verbal-pills-subtest">
                 <label class="pill-radio"><input type="radio" name="home-verbal-subtest" value="all" checked><span>🔀
                     Campuran (Semua Tipe)</span></label>
+                <label class="pill-radio"><input type="radio" name="home-verbal-subtest" value="deret"><span>🔢
+                    Deret Angka</span></label>
+                <label class="pill-radio"><input type="radio" name="home-verbal-subtest" value="logika"><span>🧠
+                    Logika Deduktif</span></label>
                 <label class="pill-radio"><input type="radio" name="home-verbal-subtest" value="analogi"><span>🔗
                     Analogi Kata</span></label>
                 <label class="pill-radio"><input type="radio" name="home-verbal-subtest" value="sinonim"><span>↔️
@@ -365,6 +369,21 @@
                     (Santai)</span></label>
                 <label class="pill-radio"><input type="radio" name="home-verbal-time" value="0"><span>Bebas (Tanpa
                     Batas)</span></label>
+              </div>
+            </div>
+
+            <!-- Mode Deret Angka Real-Time -->
+            <div class="quick-cfg-row">
+              <label class="quick-cfg-label">
+                <span>Mode Deret Angka (Matematika)</span>
+                <span id="label-dynamic-math-status"
+                  style="color:var(--accent-emerald-dark); font-weight:700;">Tak Terbatas (Real-Time)</span>
+              </label>
+              <div class="option-pills" id="home-verbal-pills-mathmode">
+                <label class="pill-radio"><input type="radio" name="home-verbal-mathmode" value="dynamic" checked><span>⚡
+                    Real-Time Tak Terbatas (Baru Tiap Sesi)</span></label>
+                <label class="pill-radio"><input type="radio" name="home-verbal-mathmode" value="static"><span>📦
+                    Bank Soal Terkurasi (JSON)</span></label>
               </div>
             </div>
           </div>

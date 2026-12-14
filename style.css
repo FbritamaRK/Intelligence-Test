@@ -1983,6 +1983,97 @@ body {
   background: #fff5f5;
 }
 
+/* Deret Angka (Math / Number Series) Formatting */
+.series-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.series-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  padding: 8px 14px;
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #0f172a;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.series-sep {
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #94a3b8;
+}
+
+.series-num.series-blank {
+  background: #d1fae5;
+  border-color: #059669;
+  color: #047857;
+  letter-spacing: 2px;
+}
+
+/* Penalaran Deduktif / Silogisme Formatting */
+.logic-prompt-block {
+  width: 100%;
+  gap: 10px;
+}
+
+.logic-premises-box {
+  width: 100%;
+  background: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logic-premise {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.logic-premise-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #047857;
+  background: #d1fae5;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+.logic-question-line {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 2px 0 0;
+}
+
+/* Disabled subtest pill state */
+.pill-radio input:disabled + span {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 /* 4 Verbal Option Buttons Grid */
 .verbal-options-grid {
   display: grid;
