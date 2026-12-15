@@ -62,7 +62,7 @@ jobs:
       - name: Generate & validate questions
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ inputs.model || vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          GEMINI_MODEL: ${{ inputs.model || 'gemini-4-hydrogen' }}
           RUN_MODE: ${{ inputs.mode || 'append' }}
         run: |
           case "$RUN_MODE" in
